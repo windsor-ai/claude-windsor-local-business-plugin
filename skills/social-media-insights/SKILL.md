@@ -8,7 +8,7 @@ description: "Report, rank, compare, and trend organic social performance across
 Read organic social data through Windsor.ai and turn it into a clear report, ranking, comparison, or trend. The organic social connectors are Instagram (`instagram`), Facebook Pages (`facebook_organic`), LinkedIn Pages (`linkedin_organic`), Threads (`threads`), TikTok (`tiktok_organic`), YouTube (`youtube`) and Google Business Profile (`google_my_business`). Pass the slug as the connector on every data and action tool call.
 
 ## Resolve scope and time
-- Call get_connectors first. If the platform is not connected, hand off to /local-business-get-started instead of guessing. If several accounts match, ask which one, unless the user asked about all accounts, all clients or every brand; then delegate to the social-media-analyst agent.
+- Call get_connectors first. If the platform is not connected, hand off to /local-business-get-started instead of guessing. If several accounts match, ask which one, unless the user asked about all accounts, all clients or every brand; then delegate to the local-business-analyst agent.
 - Read field ids from get_fields for the chosen connector, and get_options for connector options. Never guess connector slugs, account ids, field ids, or option ids. The per-platform skills (instagram, facebook-organic, linkedin-pages, threads, tiktok-organic, youtube, google-business-profile) list the fields that behave unexpectedly.
 - Use the date range the user gave. If none, use last_30d and say so. To include today, use a preset ending in T (for example last_7dT or this_monthT).
 
@@ -38,6 +38,6 @@ Lead with the requested result, then state the platform and account, the time wi
 - Publishing a new post -> /social-media-publish
 - Replying to comments, replies and reviews, hiding or deleting comments -> /social-media-engage
 - Google Business Profile hours, address, categories and other listing edits -> /google-business-profile
-- All clients or many accounts at once -> social-media-analyst agent
+- All clients or many accounts at once -> local-business-analyst agent
 - Connecting or reconnecting an account -> /local-business-get-started
 After a report that surfaces a top post, offer once to draft a post in the same format; publishing happens only after the user approves the full draft. Never offer plans, upgrades, or pricing.

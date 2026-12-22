@@ -1,0 +1,36 @@
+{
+  "name": "windsor-local-business",
+  "displayName": "Windsor.ai for Local Business",
+  "version": "0.1.0",
+  "description": "Run the online presence of a local business, or of every location an agency manages, from Claude through Windsor.ai. Report on Google Business Profile views on Search and Maps, calls, direction requests, website clicks, bookings and the search keywords that find each location, with reviews, ratings and reply rates. Answer Google reviews, publish local posts and keep hours, holiday hours, services and photos current after you approve. Add Instagram, TikTok, Facebook Pages, YouTube, LinkedIn Pages and Threads results to the same location report, publish posts and videos there, and answer their comments.",
+  "author": {
+    "name": "Windsor.ai",
+    "email": "support@windsor.ai",
+    "url": "https://windsor.ai"
+  },
+  "repository": "https://github.com/windsor-ai/claude-windsor-local-business-plugin",
+  "homepage": "https://windsor.ai",
+  "documentationUrl": "https://github.com/windsor-ai/claude-windsor-local-business-plugin#readme",
+  "supportUrl": "https://windsor.ai/contact-us/",
+  "privacyPolicyUrl": "https://windsor.ai/privacy-statement/",
+  "termsOfServiceUrl": "https://windsor.ai/terms-of-service/",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "local-business",
+    "local-seo",
+    "google-business-profile",
+    "google-maps",
+    "google-reviews",
+    "review-replies",
+    "reputation-management",
+    "multi-location",
+    "local-posts",
+    "instagram",
+    "tiktok",
+    "facebook-pages",
+    "youtube",
+    "agency",
+    "mcp"
+  ],
+  "license": "MIT"
+}

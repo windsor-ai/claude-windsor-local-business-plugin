@@ -1,0 +1,7 @@
+{
+  "windsor-local-business": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/social_media/",
+    "description": "Windsor.ai for Local Business: Google Business Profile, Instagram, TikTok, Facebook Pages, YouTube, LinkedIn Pages and Threads data, review replies, posts, comments and listing updates"
+  }
+}
